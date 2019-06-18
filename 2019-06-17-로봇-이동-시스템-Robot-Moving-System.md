@@ -1,11 +1,15 @@
-로봇을 만들려고 생각했을 때, 처음엔 몸체에 바퀴를 달고, 그 위에 로봇팔을 달려고 했다.
+로봇을 만들려고 생각했을 때, 처음엔 몸체에 바퀴를 달고 그 위에 로봇팔을 달려고 했다.
 다목적 로봇은 그렇게 하는게 맞을 것 같다.
+When I start to make a robot, at the first time I want to put wheels to body and a robot arm on there.
+It's right for multiple purpose robot.
 
 하지만 가장 처음 만들고자 하는 로봇은 "발아" 과정에 사용될 로봇이다.
+But the first robot will be used for seed "Sprout".
 
 발아는 다음과 같은 환경에서 잘 된다고 한다.
 1. 어둡고
 2. 섭씨 5도에서 30도 사이(최적의 온도는 25도)
+I heard to make a good environment for sprout
 
 매우 제한된 공간에서 이루어질 것이기 때문에 다목적 로봇으로는 자유롭게 이동이 불편해보였다. 무엇보다 층을 여러개 만든다고 했을 때, 다목적 로봇이 부피가 작지 않아 엘레베이터 제작의 난이도가 클 것 같았다.
 
